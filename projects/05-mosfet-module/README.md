@@ -12,13 +12,15 @@ An LED strip, a pump, a fan, a valve: four of them, switched or dimmed straight 
 
 The pictures are 3D pictures of the design files.
 
+The videos show revision A of this board. The files here are revision B: the fuse now sits in a holder, so a blown one is changed without a soldering iron. The board is 1 mm longer, which gives the screw heads and the capacitor more room. The circuit is the same.
+
 | What | This board |
 |---|---|
 | Supply | 5 to 15 V DC, on the screws marked DC IN |
 | Inputs | 3.3 V or 5 V from a controller's pin. High = on. PWM (switching on and off very fast) dims the load |
 | Outputs | Four, for DC loads: 2 A each, 7 A for all four together |
-| Fuse | 10 A quick, on the board |
-| Board | 36 x 54 mm, two layers, 1.6 mm, four M3 holes |
+| Fuse | 10 A quick, in a holder: pull the blown one out, push a new one in |
+| Board | 36 x 55 mm, two layers, 1.6 mm, four M3 holes |
 
 ## Connect it
 
@@ -40,7 +42,7 @@ The pictures are 3D pictures of the design files.
 | D5 to D8, R9 to R12 | Green, 2.2 k | A light at each output: it shows that the channel really conducts | |
 | D9 | SMBJ15A | Catches voltage spikes on the supply | |
 | C1 | 100 uF | A small store of energy beside the outputs | The supply dips when a motor starts |
-| F1 | 10 A | The fuse | A short circuit burns the copper |
+| F1 | 10 A | The fuse, a Littelfuse 0154010.DR: the holder comes with the fuse in it. Spare fuses are 0451010.MRL, 6.1 x 2.5 mm | A short circuit burns the copper |
 
 ## Files
 

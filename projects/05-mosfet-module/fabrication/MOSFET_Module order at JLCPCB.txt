@@ -5,7 +5,7 @@ Upload MOSFET_Module-gerbers.zip for the board, then MOSFET_Module-BOM.csv and M
 Order page settings:
   Base material              FR-4
   Layers                     2
-  Dimensions                 36.0 x 54.2 mm
+  Dimensions                 36.0 x 55.2 mm
   PCB thickness              1.6 mm
   PCB colour (solder mask)   Black
   Silkscreen                 White
@@ -30,7 +30,7 @@ The board against JLCPCB's limits:
   Copper layers                      2                  limit 1 to 32                    ok
   Board thickness                    1.60 mm            limit 0.4/0.6/0.8/1/1.2/1.6/2 mm; 2.5 to 4.5 for 12+ layers ok
   Deepest hole for its drill (aspect ratio) 5.3:1 (0.30 mm hole, 1.60 mm board) limit 10:1                       ok
-  Board size                         36.0 x 54.2 mm     limit 3 to 670 x 600 mm          ok
+  Board size                         36.0 x 55.2 mm     limit 3 to 670 x 600 mm          ok
   Surface finish                     HASL               limit HASL, ENIG, OSP            ok
   Solder mask colour                 black              limit green, purple, red, yellow, blue, white, black ok
 

@@ -15,7 +15,7 @@ The pictures are 3D pictures of the design files.
 | Inputs | 3.3 V or 5 V from a controller's pins, two for each motor. PWM (switching on and off very fast) sets the speed |
 | Chips | Two TI DRV8870, an H bridge each |
 | Protected against | Too much current, too much heat, a supply connected the wrong way round, voltage spikes |
-| Fuse | 5 A quick, on the board |
+| Fuse | 5 A quick, in a holder: pull the blown one out, push a new one in |
 | Board | 46.5 x 38 mm, two layers, 1.6 mm, four M3 holes |
 
 ## Connect it
@@ -48,7 +48,7 @@ B1 and B2 do the same for motor B. For less speed keep A1 high, and switch A2 on
 | R5 to R8 | 1 k | Protect the controller's pins while the board has no power | |
 | D3 to D6 | Green | One at each motor screw: it shows which one is plus | |
 | D7 | Red | The supply is there | |
-| F1 | 5 A | The fuse | |
+| F1 | 5 A | The fuse, a Littelfuse 0154005.DR: the holder comes with the fuse in it. Spare fuses are 0451005.MRL, 6.1 x 2.5 mm | A short circuit burns the copper |
 
 ## Files
 

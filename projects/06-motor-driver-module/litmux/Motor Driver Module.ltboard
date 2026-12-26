@@ -313,7 +313,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -340,9 +340,9 @@
   },
   {
    "ref": "F1",
-   "footprint": "F_2410_NANO2",
-   "x": 10.5,
-   "y": 4.4,
+   "footprint": "F_2410_Holder_Littelfuse_154",
+   "x": 12.35,
+   "y": 3.9,
    "rot": 0,
    "side": "F",
    "value": "5 A quick",
@@ -355,7 +355,7 @@
     "a": "1",
     "b": "2"
    },
-   "lcsc": "C48467",
+   "lcsc": "C206916",
    "locked": true,
    "props": {
     "show_ref": true,
@@ -364,11 +364,11 @@
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": [
-     -3.1727,
-     -2.34
+     -3.25,
+     -3.28
     ],
     "ref_rot": 0.0,
-    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/64ff7c9a3f50498894e4bc5a89970379.pdf?productCode=C48467",
+    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/6f03abc932cd4140deb386b96c7be93d.pdf?productCode=C206916",
     "dnp": false,
     "exclude_bom": false,
     "exclude_pos": false,
@@ -377,7 +377,7 @@
     "mask_margin": 0.0,
     "paste_margin": 0.0,
     "zone_connection": "inherit",
-    "mpn": "0451005.MRL",
+    "mpn": "0154005.DR",
     "maker": "Littelfuse",
     "sch_fields": [
      "datasheet",
@@ -430,8 +430,8 @@
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": [
-     4.21,
-     -0.0
+     1.655,
+     -3.4424
     ],
     "ref_rot": 0.0,
     "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/6bf17916e7274c4fb32122c6ec48f2db.pdf?productCode=C16072",
@@ -782,7 +782,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -917,7 +917,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -950,7 +950,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -983,7 +983,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -1016,7 +1016,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -1521,7 +1521,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -2034,7 +2034,7 @@
    "props": {
     "show_ref": false,
     "show_value": false,
-    "ref_size": 1.0,
+    "ref_size": 1.2821,
     "ref_thick": 0.15,
     "value_size": 1.0,
     "ref_pos": null,
@@ -3387,19 +3387,23 @@
    "layer": "F.Cu",
    "pts": [
     [
-     6.9,
-     2.6
+     7.0,
+     1.9
     ],
     [
-     9.2,
-     2.6
+     11.4,
+     1.9
     ],
     [
-     9.2,
-     7.6
+     11.4,
+     6.4
     ],
     [
-     7.6,
+     9.4,
+     8.0
+    ],
+    [
+     8.4,
      11.8
     ],
     [
@@ -3411,8 +3415,8 @@
      8.4
     ],
     [
-     6.9,
-     7.2
+     7.0,
+     6.4
     ]
    ],
    "thermal": false,
@@ -3423,12 +3427,12 @@
    "layer": "F.Cu",
    "pts": [
     [
-     11.8,
-     2.6
+     13.3,
+     1.9
     ],
     [
      18.0,
-     2.6
+     1.9
     ],
     [
      18.0,
@@ -3440,11 +3444,11 @@
     ],
     [
      12.6,
-     6.6
+     7.0
     ],
     [
-     11.8,
-     6.2
+     13.3,
+     6.4
     ]
    ],
    "thermal": false,
@@ -4238,8 +4242,9 @@
    "paste_ratio": 0.0
   },
   "text": {
+   "height_of": "capitals",
    "silk_line": 0.12,
-   "silk_text": 1.0,
+   "silk_text": 1.2821,
    "silk_thick": 0.15,
    "copper_line": 0.2,
    "copper_text": 1.5,
@@ -4426,7 +4431,7 @@
   },
   "board_data": {
    "title": "Motor Driver Module",
-   "revision": "A",
+   "revision": "B",
    "company": "Litmux Technologies",
    "date": "",
    "comments": "",
@@ -4612,7 +4617,7 @@
   {
    "text": "GND",
    "x": 13.5,
-   "y": 36.95,
+   "y": 37.1,
    "size": 1.1,
    "rot": 0.0,
    "layer": "F.SilkS"
@@ -4628,7 +4633,7 @@
   {
    "text": "A1",
    "x": 16.44,
-   "y": 36.95,
+   "y": 37.1,
    "size": 1.1,
    "rot": 0.0,
    "layer": "F.SilkS"
@@ -4644,7 +4649,7 @@
   {
    "text": "A2",
    "x": 18.98,
-   "y": 36.95,
+   "y": 37.1,
    "size": 1.1,
    "rot": 0.0,
    "layer": "F.SilkS"
@@ -4660,7 +4665,7 @@
   {
    "text": "B1",
    "x": 21.52,
-   "y": 36.95,
+   "y": 37.1,
    "size": 1.1,
    "rot": 0.0,
    "layer": "F.SilkS"
@@ -4676,7 +4681,7 @@
   {
    "text": "B2",
    "x": 24.06,
-   "y": 36.95,
+   "y": 37.1,
    "size": 1.1,
    "rot": 0.0,
    "layer": "F.SilkS"
@@ -4690,27 +4695,43 @@
    "layer": "B.SilkS"
   },
   {
-   "text": "MOTOR DRIVER",
-   "x": 20.2,
-   "y": 2.0,
-   "size": 1.4,
+   "text": "MOTOR",
+   "x": 22.9,
+   "y": 1.6,
+   "size": 1.6,
    "rot": 0.0,
    "layer": "F.SilkS"
   },
   {
-   "text": "1A EACH, 2.5A START",
-   "x": 20.2,
-   "y": 4.1,
+   "text": "DRIVER",
+   "x": 22.9,
+   "y": 3.55,
+   "size": 1.6,
+   "rot": 0.0,
+   "layer": "F.SilkS"
+  },
+  {
+   "text": "1A EACH",
+   "x": 22.9,
+   "y": 5.35,
+   "size": 1.0,
+   "rot": 0.0,
+   "layer": "F.SilkS"
+  },
+  {
+   "text": "2.5A START",
+   "x": 22.9,
+   "y": 6.75,
    "size": 1.0,
    "rot": 0.0,
    "layer": "F.SilkS"
   },
   {
    "text": "FUSE 5A",
-   "x": 10.4,
-   "y": 1.5,
+   "x": 18.8,
+   "y": 3.9,
    "size": 1.0,
-   "rot": 0.0,
+   "rot": 90,
    "layer": "F.SilkS"
   },
   {
@@ -4778,7 +4799,7 @@
    "layer": "B.SilkS"
   },
   {
-   "text": "LT-MOD-06 A",
+   "text": "LT-MOD-06 B",
    "x": 8.0,
    "y": 27.4,
    "size": 1.2,
@@ -14895,5 +14916,2488 @@
    ]
   }
  ],
- "outline_shape": null
+ "outline_shape": null,
+ "app": "1.2.0",
+ "footprints": {
+  "CP_Elec_6.3x7.7": {
+   "name": "CP_Elec_6.3x7.7",
+   "description": "SMD aluminium electrolytic capacitor (V-chip), can 6.3 x 7.7 mm, base plate 6.6 x 6.6, 7.2 over the terminals; KNSCHA RVT land (pads 3.5 x 1.8, gap 2.2), pad 1 = + - KNSCHA RVT specifications for approval (LCSC): the series sheet (RVT22UF16V67RV0017 / RVT220UF50V67RV0021) dimension table D x L, A = B, C, P for 4 x 5.4 .. 10 x 10.2 and the part sheets of 2026-06 (RVT47UF35V67RV0039, RVT100UF35V67RV0034): drawing (base plate with the + corners chamfered, terminals W 0.5-0.8, P 2.2 +-0.2 for 6.3), recommended land G / Y / X 4: 1.0 / 2.6 / 1.8, 5: 1.5 / 3.0 / 1.8, 6.3: 2.2 / 3.5 / 1.8, 10: 4.6 / 4.0 / 2.5, marking black (the series sheet of 2021-22 gave X 1.6 and gaps 1.0 / 1.4 / 2.1 / 4.0 - the newer sheets are used)",
+   "tags": "capacitor electrolytic aluminium aluminum polarised polarized smd v-chip vchip cp elec d6.3 6.3x7.7 knscha rvt",
+   "family": "capacitor",
+   "attr": "smd",
+   "ref_pos": [
+    0.0,
+    -5.37
+   ],
+   "value_pos": [
+    0.0,
+    4.47
+   ],
+   "body": {
+    "kind": "elec_smd",
+    "d": 6.3,
+    "h": 7.7,
+    "plate": 6.6,
+    "plate_h": 0.76,
+    "span": 7.2,
+    "gap": 2.2,
+    "lead_w": 0.65,
+    "chamfer": 0.99,
+    "mark": "#151517"
+   },
+   "params": {
+    "source": "KNSCHA RVT specifications for approval (LCSC): the series sheet (RVT22UF16V67RV0017 / RVT220UF50V67RV0021) dimension table D x L, A = B, C, P for 4 x 5.4 .. 10 x 10.2 and the part sheets of 2026-06 (RVT47UF35V67RV0039, RVT100UF35V67RV0034): drawing (base plate with the + corners chamfered, terminals W 0.5-0.8, P 2.2 +-0.2 for 6.3), recommended land G / Y / X 4: 1.0 / 2.6 / 1.8, 5: 1.5 / 3.0 / 1.8, 6.3: 2.2 / 3.5 / 1.8, 10: 4.6 / 4.0 / 2.5, marking black (the series sheet of 2021-22 gave X 1.6 and gaps 1.0 / 1.4 / 2.1 / 4.0 - the newer sheets are used)",
+    "research": "tools/library/research/parts_gap_power.json",
+    "D": 6.3,
+    "L": 7.7,
+    "A": 6.6,
+    "C": 7.2,
+    "P": 2.2,
+    "land": {
+     "X": 1.8,
+     "Y": 3.5,
+     "G": 2.2
+    },
+    "pins": {
+     "1": "+",
+     "2": "-"
+    }
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "rect",
+     "x": -2.85,
+     "y": 0.0,
+     "w": 3.5,
+     "h": 1.8,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.85,
+     "y": 0.0,
+     "w": 3.5,
+     "h": 1.8,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "poly",
+     "pts": [
+      -3.3,
+      -2.31,
+      -2.31,
+      -3.3,
+      3.3,
+      -3.3,
+      3.3,
+      3.3,
+      -2.31,
+      3.3,
+      -3.3,
+      2.31,
+      -3.3,
+      -2.31
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "circle",
+     "pts": [
+      0.0,
+      0.0,
+      3.15
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.42,
+      -2.381,
+      -2.381,
+      -3.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.381,
+      -3.42,
+      3.42,
+      -3.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      3.42,
+      -3.42,
+      3.42,
+      -1.16
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      3.42,
+      1.16,
+      3.42,
+      3.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      3.42,
+      3.42,
+      -2.381,
+      3.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.381,
+      3.42,
+      -3.42,
+      2.381
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.42,
+      2.381,
+      -3.42,
+      1.16
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.42,
+      -1.16,
+      -3.42,
+      -2.381
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.2,
+      -3.97,
+      -2.5,
+      -3.97
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.85,
+      -4.32,
+      -2.85,
+      -3.62
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -4.85,
+      -4.57,
+      4.85,
+      3.67
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "C_0603_1608Metric": {
+   "name": "C_0603_1608Metric",
+   "description": "capacitor, SMD 0603 (1608 metric), 1.60 x 0.80 mm body - IPC-7351B level B",
+   "tags": "capacitor 0603 1608 smd chip ",
+   "family": "chip",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -1.31
+   ],
+   "value_pos": [
+    0,
+    1.31
+   ],
+   "body": {
+    "kind": "chip",
+    "L": 1.6,
+    "W": 0.8,
+    "T": 0.3,
+    "H": 0.72,
+    "colour": "#b08a5a",
+    "polar": false
+   },
+   "params": {
+    "code": "0603",
+    "kind": "C",
+    "level": "B",
+    "H": 0.45
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -0.8,
+      -0.4,
+      0.8,
+      0.4
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -1.46,
+      -0.71,
+      1.46,
+      0.71
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "D_SMB": {
+   "name": "D_SMB",
+   "description": "diode, SMB (DO-214AA), 4.31 x 3.62 mm body - IPC-7351B level B",
+   "tags": "diode smb do-214aa smd",
+   "family": "diode",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -2.66
+   ],
+   "value_pos": [
+    0,
+    2.66
+   ],
+   "body": {
+    "kind": "diode_smd",
+    "bx": 4.3149999999999995,
+    "by": 3.62,
+    "bh": 2.3,
+    "lead_l": 1.1400000000000001,
+    "lead_w": 2.085,
+    "span": 5.4,
+    "shape": "flat",
+    "colour": "#2a2a2a",
+    "band": true
+   },
+   "params": {
+    "package": "SMB",
+    "level": "B",
+    "H": 2.3,
+    "pins": 2,
+    "style": "jlead"
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.21,
+     "y": 0.0,
+     "w": 1.87,
+     "h": 2.28,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.21,
+     "y": 0.0,
+     "w": 1.87,
+     "h": 2.28,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -2.157,
+      -1.81,
+      2.157,
+      1.81
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "line",
+     "pts": [
+      -1.294,
+      -1.81,
+      -1.294,
+      1.81
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -3.4,
+      -2.06,
+      3.4,
+      2.06
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.405,
+      -1.92,
+      3.145,
+      -1.92
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.405,
+      1.92,
+      3.145,
+      1.92
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -3.405,
+      -1.92,
+      -3.405,
+      1.92
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "D_SOD-123": {
+   "name": "D_SOD-123",
+   "description": "diode, SOD-123, 2.70 x 1.55 mm body - IPC-7351B level B",
+   "tags": "diode sod-123  smd",
+   "family": "diode",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -1.63
+   ],
+   "value_pos": [
+    0,
+    1.63
+   ],
+   "body": {
+    "kind": "diode_smd",
+    "bx": 2.7,
+    "by": 1.5499999999999998,
+    "bh": 1.17,
+    "lead_l": 0.35,
+    "lead_w": 0.55,
+    "span": 3.7,
+    "shape": "flat",
+    "colour": "#222222",
+    "band": true
+   },
+   "params": {
+    "package": "SOD-123",
+    "level": "B",
+    "H": 1.17,
+    "pins": 2,
+    "style": "gullwing"
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -1.66,
+     "y": 0.0,
+     "w": 1.23,
+     "h": 0.72,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 1.66,
+     "y": 0.0,
+     "w": 1.23,
+     "h": 0.72,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -1.35,
+      -0.775,
+      1.35,
+      0.775
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "line",
+     "pts": [
+      -0.81,
+      -0.775,
+      -0.81,
+      0.775
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -2.53,
+      -1.03,
+      2.53,
+      1.03
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.535,
+      -0.885,
+      2.275,
+      -0.885
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.535,
+      0.885,
+      2.275,
+      0.885
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.535,
+      -0.885,
+      -2.535,
+      0.885
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "F_2410_Holder_Littelfuse_154": {
+   "name": "F_2410_Holder_Littelfuse_154",
+   "description": "holder for a 2410 (6125 metric) SMD fuse with the fuse in it, Littelfuse 154 series OMNI-BLOK, 9.73 x 5.03 x 3.81 mm; also its empty holder 01550900M and XFCN's XF-154 / XF-155 (10.5 x 5.1 mm); the makers' pads (4.24 x 3.81, gap 2.14) - Littelfuse 154 series OMNI-BLOK data sheet, revised 2017-06-15 (LCSC C206921, C206916), 'Dimensions' + 'Recommended Pad Layout': 9.73 x 5.03 x 3.81; pads 4.24 x 3.81, gap 2.13, 10.62 over them",
+   "tags": "fuse holder fuseholder smd 2410 6125 metric nano2 omni-blok omniblok littelfuse 154 155 0154 01550900m xfcn xf-154 xf-155",
+   "family": "fuse",
+   "attr": "smd",
+   "ref_pos": [
+    0.0,
+    -3.72
+   ],
+   "value_pos": [
+    0.0,
+    3.72
+   ],
+   "body": {
+    "kind": "fuse_in_block",
+    "block": [
+     9.73,
+     5.03,
+     3.81
+    ],
+    "L": 6.1,
+    "s": 2.69,
+    "cap": 1.45,
+    "mark": [
+     -1.5,
+     -1.2,
+     1.5,
+     1.2,
+     3.53
+    ]
+   },
+   "params": {
+    "source": "Littelfuse 154 series OMNI-BLOK data sheet, revised 2017-06-15 (LCSC C206921, C206916), 'Dimensions' + 'Recommended Pad Layout': 9.73 x 5.03 x 3.81; pads 4.24 x 3.81, gap 2.13, 10.62 over them",
+    "gap": 2.14
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -3.19,
+     "y": 0.0,
+     "w": 4.24,
+     "h": 3.81,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.06561679790026247,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 3.19,
+     "y": 0.0,
+     "w": 4.24,
+     "h": 3.81,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.06561679790026247,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -5.25,
+      -2.55,
+      5.25,
+      2.55
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -3.05,
+      -1.345,
+      3.05,
+      1.345
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -5.37,
+      -2.67,
+      5.37,
+      -2.67
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      5.37,
+      -2.67,
+      5.37,
+      -2.165
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      5.37,
+      2.165,
+      5.37,
+      2.67
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      5.37,
+      2.67,
+      -5.37,
+      2.67
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -5.37,
+      2.67,
+      -5.37,
+      2.165
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -5.37,
+      -2.165,
+      -5.37,
+      -2.67
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -5.62,
+      -2.92,
+      5.62,
+      2.92
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "LED_0603_1608Metric": {
+   "name": "LED_0603_1608Metric",
+   "description": "LED, SMD 0603 (1608 metric), 1.60 x 0.80 mm body - IPC-7351B level B",
+   "tags": "LED 0603 1608 smd chip ",
+   "family": "chip",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -1.31
+   ],
+   "value_pos": [
+    0,
+    1.31
+   ],
+   "body": {
+    "kind": "chip",
+    "L": 1.6,
+    "W": 0.8,
+    "T": 0.3,
+    "H": 0.63,
+    "colour": "#f2f2f2",
+    "polar": true,
+    "led": true
+   },
+   "params": {
+    "code": "0603",
+    "kind": "LED",
+    "level": "B",
+    "H": 0.45
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -0.8,
+      -0.4,
+      0.8,
+      0.4
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "line",
+     "pts": [
+      -0.48,
+      -0.4,
+      -0.48,
+      0.4
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -1.46,
+      -0.71,
+      1.46,
+      0.71
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.21,
+      -0.715,
+      1.21,
+      -0.715
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.21,
+      0.715,
+      1.21,
+      0.715
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.47,
+      -0.715,
+      -1.47,
+      0.715
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.47,
+      -0.715,
+      -1.21,
+      -0.715
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.47,
+      0.715,
+      -1.21,
+      0.715
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "MountingHole_3.2mm_M3": {
+   "name": "MountingHole_3.2mm_M3",
+   "description": "mounting hole for an M3 screw: hole \u00d83.2 mm (ISO 273 fine), not plated; screw head \u00d86.0 mm",
+   "tags": "mounting hole screw m3 npth",
+   "family": "mounting_hole",
+   "attr": "through_hole",
+   "ref_pos": [
+    0.0,
+    -4.17
+   ],
+   "value_pos": [
+    0.0,
+    4.17
+   ],
+   "body": {
+    "kind": "pad_only"
+   },
+   "params": {
+    "screw": "M3",
+    "hole": 3.2,
+    "head": 6.0,
+    "source": "ISO 273 clearance holes; DIN 7985 / ISO 7045 pan heads"
+   },
+   "pads": [
+    {
+     "number": "",
+     "kind": "npth",
+     "shape": "circle",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 3.2,
+     "h": 3.2,
+     "rot": 0.0,
+     "drill": 3.2,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "circle",
+     "pts": [
+      0.0,
+      0.0,
+      3.0
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "circle",
+     "pts": [
+      0.0,
+      0.0,
+      3.12
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -3.37,
+      -3.37,
+      3.37,
+      3.37
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "PinHeader_1x05_P2.54mm_Vertical": {
+   "name": "PinHeader_1x05_P2.54mm_Vertical",
+   "description": "pin header (male), 1 row of 5 pins at 2.54 mm, vertical - square posts 0.64 mm; drill 1.00 mm (the makers' recommended hole), pads 1.60 x 1.60 mm",
+   "tags": "pin header male dupont 1x05 2.54mm vertical connector tht 0.1in",
+   "family": "tht",
+   "attr": "through_hole",
+   "ref_pos": [
+    -0.38,
+    -2.44
+   ],
+   "value_pos": [
+    -0.38,
+    12.6
+   ],
+   "body": {
+    "kind": "header",
+    "rows": 1,
+    "cols": 5,
+    "pitch": 2.54,
+    "female": false,
+    "angle": "vertical",
+    "colour": "#1a1a1a",
+    "mirror": false,
+    "post": 0.64,
+    "ins": 2.5,
+    "above": 6.0,
+    "fem": 8.5,
+    "off": 1.5,
+    "thick": 2.5,
+    "tail": 6.0
+   },
+   "params": {
+    "rows": 1,
+    "n": 5,
+    "pitch": 2.54,
+    "female": false,
+    "angle": "vertical",
+    "drill": 1.0,
+    "milling": false
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "tht",
+     "shape": "rect",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 1.6,
+     "h": 1.6,
+     "rot": 0.0,
+     "drill": 1.0,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "tht",
+     "shape": "circle",
+     "x": 0.0,
+     "y": 2.54,
+     "w": 1.6,
+     "h": 1.6,
+     "rot": 0.0,
+     "drill": 1.0,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "3",
+     "kind": "tht",
+     "shape": "circle",
+     "x": 0.0,
+     "y": 5.08,
+     "w": 1.6,
+     "h": 1.6,
+     "rot": 0.0,
+     "drill": 1.0,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "4",
+     "kind": "tht",
+     "shape": "circle",
+     "x": 0.0,
+     "y": 7.62,
+     "w": 1.6,
+     "h": 1.6,
+     "rot": 0.0,
+     "drill": 1.0,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "5",
+     "kind": "tht",
+     "shape": "circle",
+     "x": 0.0,
+     "y": 10.16,
+     "w": 1.6,
+     "h": 1.6,
+     "rot": 0.0,
+     "drill": 1.0,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -1.27,
+      -1.27,
+      1.27,
+      11.43
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.39,
+      -1.39,
+      1.39,
+      -1.39
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      1.39,
+      -1.39,
+      1.39,
+      11.55
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      1.39,
+      11.55,
+      -1.39,
+      11.55
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -1.39,
+      11.55,
+      -1.39,
+      -1.39
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "poly",
+     "pts": [
+      -1.54,
+      0.0,
+      -2.14,
+      0.33,
+      -2.14,
+      -0.33,
+      -1.54,
+      0.0
+     ],
+     "width": 0.1,
+     "fill": true
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -2.39,
+      -1.64,
+      1.64,
+      11.8
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "R_0603_1608Metric": {
+   "name": "R_0603_1608Metric",
+   "description": "resistor, SMD 0603 (1608 metric), 1.60 x 0.80 mm body - IPC-7351B level B",
+   "tags": "resistor 0603 1608 smd chip ",
+   "family": "chip",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -1.31
+   ],
+   "value_pos": [
+    0,
+    1.31
+   ],
+   "body": {
+    "kind": "chip",
+    "L": 1.6,
+    "W": 0.8,
+    "T": 0.3,
+    "H": 0.45,
+    "colour": "#1d1d1d",
+    "polar": false
+   },
+   "params": {
+    "code": "0603",
+    "kind": "R",
+    "level": "B",
+    "H": 0.45
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 0.78,
+     "y": 0.0,
+     "w": 0.86,
+     "h": 0.91,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -0.8,
+      -0.4,
+      0.8,
+      0.4
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -1.46,
+      -0.71,
+      1.46,
+      0.71
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  },
+  "R_1206_3216Metric": {
+   "name": "R_1206_3216Metric",
+   "description": "resistor, SMD 1206 (3216 metric), 3.20 x 1.60 mm body - IPC-7351B level B",
+   "tags": "resistor 1206 3216 smd chip ",
+   "family": "chip",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -1.71
+   ],
+   "value_pos": [
+    0,
+    1.71
+   ],
+   "body": {
+    "kind": "chip",
+    "L": 3.2,
+    "W": 1.6,
+    "T": 0.5,
+    "H": 0.6,
+    "colour": "#1d1d1d",
+    "polar": false
+   },
+   "params": {
+    "code": "1206",
+    "kind": "R",
+    "level": "B",
+    "H": 0.6
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -1.46,
+     "y": 0.0,
+     "w": 1.09,
+     "h": 1.71,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 1.46,
+     "y": 0.0,
+     "w": 1.09,
+     "h": 1.71,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -1.6,
+      -0.8,
+      1.6,
+      0.8
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -2.26,
+      -1.11,
+      2.26,
+      1.11
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -0.655,
+      -1.115,
+      0.655,
+      -1.115
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -0.655,
+      1.115,
+      0.655,
+      1.115
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "R_2512_6332Metric": {
+   "name": "R_2512_6332Metric",
+   "description": "resistor, SMD 2512 (6332 metric), 6.35 x 3.20 mm body - IPC-7351B level B",
+   "tags": "resistor 2512 6332 smd chip ",
+   "family": "chip",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -2.53
+   ],
+   "value_pos": [
+    0,
+    2.53
+   ],
+   "body": {
+    "kind": "chip",
+    "L": 6.35,
+    "W": 3.2,
+    "T": 0.6,
+    "H": 0.6,
+    "colour": "#1d1d1d",
+    "polar": false
+   },
+   "params": {
+    "code": "2512",
+    "kind": "R",
+    "level": "B",
+    "H": 0.6
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.98,
+     "y": 0.0,
+     "w": 1.19,
+     "h": 3.36,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.98,
+     "y": 0.0,
+     "w": 1.19,
+     "h": 3.36,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -3.175,
+      -1.6,
+      3.175,
+      1.6
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -3.83,
+      -1.93,
+      3.83,
+      1.93
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.125,
+      -1.94,
+      2.125,
+      -1.94
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.125,
+      1.94,
+      2.125,
+      1.94
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm": {
+   "name": "SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm",
+   "description": "SOIC, 8 pins, 3.9 x 4.9 mm body, 1.27 mm pitch, exposed pad 2.41 x 3.3 mm (JEDEC MS-012) - IPC-7351B level B",
+   "tags": "soic soic so 8 pin 1.27 ms-012 smd ic exposed pad ep",
+   "family": "so",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -3.3000000000000003
+   ],
+   "value_pos": [
+    0,
+    3.3000000000000003
+   ],
+   "body": {
+    "kind": "gullwing",
+    "bx": 3.9,
+    "by": 4.9,
+    "bh": 1.45,
+    "standoff": 0.15,
+    "pitch": 1.27,
+    "lead_w": 0.41000000000000003,
+    "lead_l": 0.835,
+    "span_x": 6.0,
+    "span_y": 0.0,
+    "per_side": [
+     4,
+     0,
+     4,
+     0
+    ],
+    "ep": [
+     2.41,
+     3.3
+    ],
+    "colour": "#222222"
+   },
+   "params": {
+    "package": "SOIC",
+    "pins": 8,
+    "pitch": 1.27,
+    "H": 1.45,
+    "level": "B",
+    "ep": [
+     2.41,
+     3.3
+    ]
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": -1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": -0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "3",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": 0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "4",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": 1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "5",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": 1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "6",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": 0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "7",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": -0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "8",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": -1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "9",
+     "kind": "smd",
+     "shape": "rect",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.41,
+     "h": 3.3,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": false
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": -0.602,
+     "y": -1.1,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": -0.602,
+     "y": 0.0,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": -0.602,
+     "y": 1.1,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": 0.602,
+     "y": -1.1,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": 0.602,
+     "y": 0.0,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "",
+     "kind": "paste",
+     "shape": "roundrect",
+     "x": 0.602,
+     "y": 1.1,
+     "w": 0.93,
+     "h": 0.85,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "poly",
+     "pts": [
+      -0.975,
+      -2.45,
+      1.95,
+      -2.45,
+      1.95,
+      2.45,
+      -1.95,
+      2.45,
+      -1.95,
+      -1.475,
+      -0.975,
+      -2.45
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -3.7,
+      -2.7,
+      3.7,
+      2.7
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.06,
+      -2.56,
+      2.06,
+      -2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      2.06,
+      2.56,
+      -2.06,
+      2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.06,
+      -2.56,
+      -3.45,
+      -2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "SOIC-8_3.9x4.9mm_P1.27mm": {
+   "name": "SOIC-8_3.9x4.9mm_P1.27mm",
+   "description": "SOIC, 8 pins, 3.9 x 4.9 mm body, 1.27 mm pitch (JEDEC MS-012) - IPC-7351B level B",
+   "tags": "soic soic so 8 pin 1.27 ms-012 smd ic",
+   "family": "so",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -3.3000000000000003
+   ],
+   "value_pos": [
+    0,
+    3.3000000000000003
+   ],
+   "body": {
+    "kind": "gullwing",
+    "bx": 3.9,
+    "by": 4.9,
+    "bh": 1.45,
+    "standoff": 0.15,
+    "pitch": 1.27,
+    "lead_w": 0.41000000000000003,
+    "lead_l": 0.835,
+    "span_x": 6.0,
+    "span_y": 0.0,
+    "per_side": [
+     4,
+     0,
+     4,
+     0
+    ],
+    "ep": null,
+    "colour": "#222222"
+   },
+   "params": {
+    "package": "SOIC",
+    "pins": 8,
+    "pitch": 1.27,
+    "H": 1.45,
+    "level": "B"
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": -1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": -0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "3",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": 0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "4",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -2.47,
+     "y": 1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "5",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": 1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "6",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": 0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "7",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": -0.635,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "8",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 2.47,
+     "y": -1.905,
+     "w": 1.96,
+     "h": 0.58,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "poly",
+     "pts": [
+      -0.975,
+      -2.45,
+      1.95,
+      -2.45,
+      1.95,
+      2.45,
+      -1.95,
+      2.45,
+      -1.95,
+      -1.475,
+      -0.975,
+      -2.45
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -3.7,
+      -2.7,
+      3.7,
+      2.7
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.06,
+      -2.56,
+      2.06,
+      -2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      2.06,
+      2.56,
+      -2.06,
+      2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.06,
+      -2.56,
+      -3.45,
+      -2.56
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "SOT-23": {
+   "name": "SOT-23",
+   "description": "SOT-23, 3 pins, 1.30 x 2.92 mm body, 0.95 mm pitch (JEDEC TO-236AB) - IPC-7351B level B",
+   "tags": "sot-23 sot sc-70 transistor smd",
+   "family": "sot",
+   "attr": "smd",
+   "ref_pos": [
+    0,
+    -2.31
+   ],
+   "value_pos": [
+    0,
+    2.31
+   ],
+   "body": {
+    "kind": "gullwing",
+    "bx": 1.2999999999999998,
+    "by": 2.92,
+    "bh": 0.95,
+    "standoff": 0.05,
+    "pitch": 0.95,
+    "lead_w": 0.4,
+    "lead_l": 0.4,
+    "span_x": 2.37,
+    "span_y": 0.0,
+    "per_side": [
+     2,
+     0,
+     1,
+     0
+    ],
+    "leads": [
+     [
+      -0.6499999999999999,
+      -0.95,
+      "left"
+     ],
+     [
+      -0.6499999999999999,
+      0.95,
+      "left"
+     ],
+     [
+      0.6499999999999999,
+      0.0,
+      "right"
+     ]
+    ],
+    "colour": "#222222"
+   },
+   "params": {
+    "package": "SOT-23",
+    "pins": 3,
+    "pitch": 0.95,
+    "H": 0.95,
+    "level": "B"
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -0.95,
+     "y": -0.95,
+     "w": 1.43,
+     "h": 0.57,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": -0.95,
+     "y": 0.95,
+     "w": 1.43,
+     "h": 0.57,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "3",
+     "kind": "smd",
+     "shape": "roundrect",
+     "x": 0.95,
+     "y": 0.0,
+     "w": 1.43,
+     "h": 0.57,
+     "rot": 0.0,
+     "drill": null,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "poly",
+     "pts": [
+      -0.325,
+      -1.46,
+      0.65,
+      -1.46,
+      0.65,
+      1.46,
+      -0.65,
+      1.46,
+      -0.65,
+      -1.135,
+      -0.325,
+      -1.46
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -1.92,
+      -1.71,
+      1.92,
+      1.71
+     ],
+     "width": 0.05,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -0.76,
+      -1.57,
+      0.76,
+      -1.57
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      0.76,
+      -1.57,
+      0.76,
+      -0.55
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      0.76,
+      0.55,
+      0.76,
+      1.57
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      0.76,
+      1.57,
+      -0.76,
+      1.57
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -0.76,
+      0.39,
+      -0.76,
+      -0.39
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -0.76,
+      -1.57,
+      -1.665,
+      -1.57
+     ],
+     "width": 0.12,
+     "fill": false
+    }
+   ]
+  },
+  "TerminalBlock_KEFA_KF128_1x02_P5.08mm": {
+   "name": "TerminalBlock_KEFA_KF128_1x02_P5.08mm",
+   "description": "screw terminal block KEFA KF128-5.08, 2 ways at 5.08 mm, 10.7 x 14.1 mm (deep x high) - KEFA KF128-5.08 drawing (21.03.13, LCSC C474952); drill 1.40 mm (the maker's hole), pads 2.00 mm",
+   "tags": "terminal block screw connector wire 2pin 2-way 5.08mm kf128 kefa rising clamp tht",
+   "family": "tht",
+   "attr": "through_hole",
+   "ref_pos": [
+    2.78,
+    -6.57
+   ],
+   "value_pos": [
+    2.78,
+    6.47
+   ],
+   "body": {
+    "kind": "clamp_term",
+    "n": 2,
+    "pitch": 5.08,
+    "bx": 10.16,
+    "by": 10.7,
+    "bh": 14.1,
+    "cx": 2.54,
+    "cy": -0.050000000000000266,
+    "colour": "#3f9c63",
+    "mouth": "y+",
+    "lead": [
+     0.9,
+     0.8
+    ]
+   },
+   "params": {
+    "n": 2,
+    "pitch": 5.08,
+    "drill": 1.4,
+    "milling": false,
+    "source": "KEFA KF128-5.08 drawing (21.03.13, LCSC C474952)"
+   },
+   "pads": [
+    {
+     "number": "1",
+     "kind": "tht",
+     "shape": "rect",
+     "x": 0.0,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 2.0,
+     "rot": 0.0,
+     "drill": 1.4,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    },
+    {
+     "number": "2",
+     "kind": "tht",
+     "shape": "circle",
+     "x": 5.08,
+     "y": 0.0,
+     "w": 2.0,
+     "h": 2.0,
+     "rot": 0.0,
+     "drill": 1.4,
+     "roundness": 0.25,
+     "side": "F",
+     "paste": true
+    }
+   ],
+   "graphics": [
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      -2.54,
+      -5.4,
+      7.62,
+      5.3
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      7.62,
+      -4.05,
+      8.22,
+      -3.2
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "rect",
+     "pts": [
+      7.62,
+      3.8,
+      8.22,
+      4.65
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.Fab",
+     "kind": "line",
+     "pts": [
+      -2.54,
+      4.45,
+      7.62,
+      4.45
+     ],
+     "width": 0.1,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.66,
+      -5.52,
+      7.74,
+      -5.52
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      7.74,
+      -5.52,
+      7.74,
+      5.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      7.74,
+      5.42,
+      -2.66,
+      5.42
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.66,
+      5.42,
+      -2.66,
+      -5.52
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.SilkS",
+     "kind": "line",
+     "pts": [
+      -2.66,
+      4.45,
+      7.74,
+      4.45
+     ],
+     "width": 0.12,
+     "fill": false
+    },
+    {
+     "layer": "F.CrtYd",
+     "kind": "rect",
+     "pts": [
+      -2.91,
+      -5.77,
+      8.47,
+      5.67
+     ],
+     "width": 0.05,
+     "fill": false
+    }
+   ]
+  }
+ }
 }
