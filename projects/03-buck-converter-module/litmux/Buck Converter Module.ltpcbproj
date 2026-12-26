@@ -1,0 +1,9 @@
+{
+ "format": "litmux-pcb-project",
+ "version": 1,
+ "name": "Buck Converter Module",
+ "schematic": "Buck Converter Module.ltsch",
+ "board": "Buck Converter Module.ltboard",
+ "libraries": "Libraries",
+ "created": "2026-12-24T11:58:33"
+}

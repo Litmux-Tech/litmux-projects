@@ -1,0 +1,9 @@
+{
+ "format": "litmux-pcb-project",
+ "version": 1,
+ "name": "555 LED Flasher",
+ "schematic": "555 LED Flasher.ltsch",
+ "board": "555 LED Flasher.ltboard",
+ "libraries": "Libraries",
+ "created": "2026-12-24T15:05:56"
+}

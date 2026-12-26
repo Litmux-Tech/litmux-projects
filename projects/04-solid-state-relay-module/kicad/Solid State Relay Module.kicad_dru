@@ -1,0 +1,68 @@
+(version 1)
+# The distances between net classes, from Litmux Studio's Constraint manager
+(rule "Default to Line clearance"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Line' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Default to Live clearance"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Live' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Default to Load clearance"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Load' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Default to Tap clearance"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Line to Live clearance"
+  (condition "A.NetClass == 'Line' && B.NetClass == 'Live' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Line to Load clearance"
+  (condition "A.NetClass == 'Line' && B.NetClass == 'Load' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Line to Power clearance"
+  (condition "A.NetClass == 'Line' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Line to Tap clearance"
+  (condition "A.NetClass == 'Line' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Live to Load clearance"
+  (condition "A.NetClass == 'Live' && B.NetClass == 'Load' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Live to Power clearance"
+  (condition "A.NetClass == 'Live' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Live to Tap clearance"
+  (condition "A.NetClass == 'Live' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Load to Load clearance"
+  (condition "A.NetClass == 'Load' && B.NetClass == 'Load' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 2.5mm)))
+(rule "Load to Power clearance"
+  (condition "A.NetClass == 'Load' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Power to Tap clearance"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 6mm)))
+(rule "Default to Line creepage"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Line' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Default to Live creepage"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Live' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Default to Load creepage"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Load' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Default to Tap creepage"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Line to Power creepage"
+  (condition "A.NetClass == 'Line' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Live to Power creepage"
+  (condition "A.NetClass == 'Live' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Load to Power creepage"
+  (condition "A.NetClass == 'Load' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))
+(rule "Power to Tap creepage"
+  (condition "A.NetClass == 'Power' && B.NetClass == 'Tap' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6mm)))

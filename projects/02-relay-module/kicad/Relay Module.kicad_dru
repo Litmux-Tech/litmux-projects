@@ -1,0 +1,14 @@
+(version 1)
+# The distances between net classes, from Litmux Studio's Constraint manager
+(rule "Default to Mains clearance"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Mains' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 3.7mm)))
+(rule "Mains to Power clearance"
+  (condition "A.NetClass == 'Mains' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint clearance (min 3.7mm)))
+(rule "Default to Mains creepage"
+  (condition "A.NetClass == 'Default' && B.NetClass == 'Mains' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6.4mm)))
+(rule "Mains to Power creepage"
+  (condition "A.NetClass == 'Mains' && B.NetClass == 'Power' && A.NetName != '' && B.NetName != '' && A.NetName != 'unconnected-*' && B.NetName != 'unconnected-*'")
+  (constraint creepage (min 6.4mm)))

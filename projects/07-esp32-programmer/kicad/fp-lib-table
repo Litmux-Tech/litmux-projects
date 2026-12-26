@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Litmux")(type "KiCad")(uri "${KIPRJMOD}/Litmux.pretty")(options "")(descr "Exported from Litmux Studio"))
+)

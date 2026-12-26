@@ -1,0 +1,9 @@
+{
+ "format": "litmux-pcb-project",
+ "version": 1,
+ "name": "Solid State Relay Module",
+ "schematic": "Solid State Relay Module.ltsch",
+ "board": "Solid State Relay Module.ltboard",
+ "libraries": "Libraries",
+ "created": "2026-12-24T20:30:40"
+}

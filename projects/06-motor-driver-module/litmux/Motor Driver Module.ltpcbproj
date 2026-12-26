@@ -1,0 +1,9 @@
+{
+ "format": "litmux-pcb-project",
+ "version": 1,
+ "name": "Motor Driver Module",
+ "schematic": "Motor Driver Module.ltsch",
+ "board": "Motor Driver Module.ltboard",
+ "libraries": "Libraries",
+ "created": "2026-12-25T15:21:12"
+}

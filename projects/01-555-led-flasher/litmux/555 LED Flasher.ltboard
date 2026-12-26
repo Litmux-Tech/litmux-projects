@@ -1,0 +1,1502 @@
+{
+ "format": "ltboard",
+ "version": 1,
+ "name": "555 LED Flasher",
+ "process": "milling",
+ "rules": {
+  "label": "Milled on a CNC router (single or double sided)",
+  "clearance": 0.4,
+  "track": 0.6,
+  "via_drill": 0.8,
+  "via_pad": 1.8,
+  "edge": 0.6,
+  "min_drill": 0.6,
+  "min_ring": 0.4,
+  "layers": 1,
+  "footprints": "tht",
+  "copper_side": "B",
+  "stackup": [
+   [
+    "core",
+    "FR4",
+    1.545,
+    4.5
+   ],
+   [
+    "B.Cu",
+    "",
+    0.035
+   ]
+  ],
+  "thickness": 1.6
+ },
+ "outline": [
+  [
+   29.0,
+   0.0
+  ],
+  [
+   29.1205,
+   0.0073
+  ],
+  [
+   29.2393,
+   0.0291
+  ],
+  [
+   29.3546,
+   0.065
+  ],
+  [
+   29.4647,
+   0.1145
+  ],
+  [
+   29.5681,
+   0.177
+  ],
+  [
+   29.6631,
+   0.2515
+  ],
+  [
+   29.7485,
+   0.3369
+  ],
+  [
+   29.823,
+   0.4319
+  ],
+  [
+   29.8855,
+   0.5353
+  ],
+  [
+   29.935,
+   0.6454
+  ],
+  [
+   29.9709,
+   0.7607
+  ],
+  [
+   29.9927,
+   0.8795
+  ],
+  [
+   30.0,
+   1.0
+  ],
+  [
+   30.0,
+   26.0
+  ],
+  [
+   29.9927,
+   26.1205
+  ],
+  [
+   29.9709,
+   26.2393
+  ],
+  [
+   29.935,
+   26.3546
+  ],
+  [
+   29.8855,
+   26.4647
+  ],
+  [
+   29.823,
+   26.5681
+  ],
+  [
+   29.7485,
+   26.6631
+  ],
+  [
+   29.6631,
+   26.7485
+  ],
+  [
+   29.5681,
+   26.823
+  ],
+  [
+   29.4647,
+   26.8855
+  ],
+  [
+   29.3546,
+   26.935
+  ],
+  [
+   29.2393,
+   26.9709
+  ],
+  [
+   29.1205,
+   26.9927
+  ],
+  [
+   29.0,
+   27.0
+  ],
+  [
+   1.0,
+   27.0
+  ],
+  [
+   0.8795,
+   26.9927
+  ],
+  [
+   0.7607,
+   26.9709
+  ],
+  [
+   0.6454,
+   26.935
+  ],
+  [
+   0.5353,
+   26.8855
+  ],
+  [
+   0.4319,
+   26.823
+  ],
+  [
+   0.3369,
+   26.7485
+  ],
+  [
+   0.2515,
+   26.6631
+  ],
+  [
+   0.177,
+   26.5681
+  ],
+  [
+   0.1145,
+   26.4647
+  ],
+  [
+   0.065,
+   26.3546
+  ],
+  [
+   0.0291,
+   26.2393
+  ],
+  [
+   0.0073,
+   26.1205
+  ],
+  [
+   0.0,
+   26.0
+  ],
+  [
+   0.0,
+   1.0
+  ],
+  [
+   0.0073,
+   0.8795
+  ],
+  [
+   0.0291,
+   0.7607
+  ],
+  [
+   0.065,
+   0.6454
+  ],
+  [
+   0.1145,
+   0.5353
+  ],
+  [
+   0.177,
+   0.4319
+  ],
+  [
+   0.2515,
+   0.3369
+  ],
+  [
+   0.3369,
+   0.2515
+  ],
+  [
+   0.4319,
+   0.177
+  ],
+  [
+   0.5353,
+   0.1145
+  ],
+  [
+   0.6454,
+   0.065
+  ],
+  [
+   0.7607,
+   0.0291
+  ],
+  [
+   0.8795,
+   0.0073
+  ],
+  [
+   1.0,
+   0.0
+  ]
+ ],
+ "parts": [
+  {
+   "ref": "B1",
+   "footprint": "TerminalBlock_1x02_P5.08mm_Milling",
+   "x": 5.08,
+   "y": 5.08,
+   "rot": 270.0,
+   "side": "F",
+   "value": "9",
+   "kind": "battery",
+   "nets": {
+    "1": "VCC",
+    "2": "GND"
+   },
+   "pinmap": {
+    "+": "1",
+    "-": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     -3.42,
+     0.0
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p1"
+   }
+  },
+  {
+   "ref": "R1",
+   "footprint": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal_Milling",
+   "x": 22.86,
+   "y": 3.81,
+   "rot": 270.0,
+   "side": "F",
+   "value": "1k",
+   "kind": "resistor",
+   "nets": {
+    "1": "VCC",
+    "2": "N1"
+   },
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     -1.76,
+     0.0
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p2"
+   }
+  },
+  {
+   "ref": "R2",
+   "footprint": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal_Milling",
+   "x": 26.67,
+   "y": 6.35,
+   "rot": 270.0,
+   "side": "F",
+   "value": "47k",
+   "kind": "resistor",
+   "nets": {
+    "1": "N1",
+    "2": "TIMING"
+   },
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     -2.71,
+     0.0
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p3"
+   }
+  },
+  {
+   "ref": "C1",
+   "footprint": "CP_Radial_D6.3mm_P2.50mm_Milling",
+   "x": 25.4,
+   "y": 21.59,
+   "rot": 270.0,
+   "side": "F",
+   "value": "10u",
+   "kind": "electrolytic",
+   "nets": {
+    "1": "TIMING",
+    "2": "GND"
+   },
+   "pinmap": {
+    "+": "1",
+    "-": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     -2.78,
+     0.0
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p4"
+   }
+  },
+  {
+   "ref": "U1",
+   "footprint": "DIP-8_W7.62mm_Milling",
+   "x": 11.43,
+   "y": 6.35,
+   "rot": 0.0,
+   "side": "F",
+   "value": "555 timer",
+   "kind": "timer555",
+   "nets": {
+    "7": "N1",
+    "2": "TIMING",
+    "6": "TIMING",
+    "8": "VCC",
+    "4": "VCC",
+    "3": "OUT",
+    "5": "N2",
+    "1": "GND"
+   },
+   "pinmap": {
+    "GND": "1",
+    "TRIG": "2",
+    "OUT": "3",
+    "RST": "4",
+    "CTRL": "5",
+    "THR": "6",
+    "DIS": "7",
+    "VCC": "8"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     3.81,
+     -2.71
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p5"
+   }
+  },
+  {
+   "ref": "C2",
+   "footprint": "C_Disc_D5.0mm_W2.5mm_P5.00mm_Milling",
+   "x": 19.05,
+   "y": 17.78,
+   "rot": 270.0,
+   "side": "F",
+   "value": "10n",
+   "kind": "capacitor",
+   "nets": {
+    "1": "N2",
+    "2": "GND"
+   },
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     -2.03,
+     0.0
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p6"
+   }
+  },
+  {
+   "ref": "R3",
+   "footprint": "R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal_Milling",
+   "x": 13.97,
+   "y": 17.78,
+   "rot": 180.0,
+   "side": "F",
+   "value": "470",
+   "kind": "resistor",
+   "nets": {
+    "1": "OUT",
+    "2": "N3"
+   },
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     5.08,
+     2.13
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p7"
+   }
+  },
+  {
+   "ref": "D1",
+   "footprint": "LED_D5.0mm_Milling",
+   "x": 3.8100000000000023,
+   "y": 24.13,
+   "rot": 90.0,
+   "side": "F",
+   "value": "red",
+   "kind": "led",
+   "nets": {
+    "2": "N3",
+    "1": "GND"
+   },
+   "pinmap": {
+    "b": "1",
+    "a": "2"
+   },
+   "lcsc": "",
+   "locked": false,
+   "props": {
+    "show_ref": true,
+    "show_value": false,
+    "ref_size": 1.0,
+    "ref_thick": 0.15,
+    "value_size": 1.0,
+    "ref_pos": [
+     4.88,
+     -2.4986
+    ],
+    "ref_rot": 0.0,
+    "datasheet": "",
+    "dnp": false,
+    "exclude_bom": false,
+    "exclude_pos": false,
+    "exempt_courtyard": false,
+    "clearance": 0.0,
+    "mask_margin": 0.0,
+    "paste_margin": 0.0,
+    "zone_connection": "inherit",
+    "sid": "p8"
+   }
+  }
+ ],
+ "tracks": [
+  {
+   "net": "VCC",
+   "layer": "B.Cu",
+   "width": 1.2,
+   "pts": [
+    [
+     5.08,
+     5.08
+    ],
+    [
+     5.08,
+     3.81
+    ],
+    [
+     6.35,
+     2.54
+    ],
+    [
+     21.59,
+     2.54
+    ],
+    [
+     22.86,
+     3.81
+    ]
+   ]
+  },
+  {
+   "net": "VCC",
+   "layer": "B.Cu",
+   "width": 1.2,
+   "pts": [
+    [
+     19.05,
+     2.54
+    ],
+    [
+     19.05,
+     6.35
+    ]
+   ]
+  },
+  {
+   "net": "VCC",
+   "layer": "B.Cu",
+   "width": 1.2,
+   "pts": [
+    [
+     11.43,
+     13.97
+    ],
+    [
+     12.7,
+     13.97
+    ]
+   ]
+  },
+  {
+   "net": "VCC",
+   "layer": "B.Cu",
+   "width": 1.2,
+   "pts": [
+    [
+     12.7,
+     13.97
+    ],
+    [
+     13.97,
+     12.7
+    ],
+    [
+     13.97,
+     7.62
+    ],
+    [
+     15.24,
+     6.35
+    ],
+    [
+     19.05,
+     6.35
+    ]
+   ]
+  },
+  {
+   "net": "N1",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     19.05,
+     8.89
+    ],
+    [
+     25.4,
+     8.89
+    ],
+    [
+     26.67,
+     7.62
+    ],
+    [
+     26.67,
+     6.35
+    ]
+   ]
+  },
+  {
+   "net": "N1",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     22.86,
+     8.89
+    ],
+    [
+     22.86,
+     13.97
+    ]
+   ]
+  },
+  {
+   "net": "TIMING",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     11.43,
+     8.89
+    ],
+    [
+     8.89,
+     8.89
+    ],
+    [
+     7.62,
+     10.16
+    ],
+    [
+     7.62,
+     19.05
+    ],
+    [
+     8.89,
+     20.32
+    ],
+    [
+     25.4,
+     20.32
+    ],
+    [
+     26.67,
+     19.05
+    ],
+    [
+     26.67,
+     16.51
+    ]
+   ]
+  },
+  {
+   "net": "TIMING",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     19.05,
+     11.43
+    ],
+    [
+     17.78,
+     11.43
+    ]
+   ]
+  },
+  {
+   "net": "TIMING",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     17.78,
+     11.43
+    ],
+    [
+     16.51,
+     12.7
+    ],
+    [
+     16.51,
+     20.32
+    ]
+   ]
+  },
+  {
+   "net": "TIMING",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     25.4,
+     20.32
+    ],
+    [
+     25.4,
+     21.59
+    ]
+   ]
+  },
+  {
+   "net": "N2",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     19.05,
+     13.97
+    ],
+    [
+     19.05,
+     17.78
+    ]
+   ]
+  },
+  {
+   "net": "OUT",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     11.43,
+     11.43
+    ],
+    [
+     10.16,
+     11.43
+    ]
+   ]
+  },
+  {
+   "net": "OUT",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     10.16,
+     11.43
+    ],
+    [
+     8.89,
+     12.7
+    ],
+    [
+     8.89,
+     16.51
+    ],
+    [
+     10.16,
+     17.78
+    ],
+    [
+     13.97,
+     17.78
+    ]
+   ]
+  },
+  {
+   "net": "N3",
+   "layer": "B.Cu",
+   "width": 0.6,
+   "pts": [
+    [
+     3.81,
+     17.78
+    ],
+    [
+     3.81,
+     21.59
+    ]
+   ]
+  }
+ ],
+ "vias": [],
+ "zones": [
+  {
+   "net": "GND",
+   "layer": "B.Cu",
+   "pts": [
+    [
+     29.0,
+     0.0
+    ],
+    [
+     29.1205,
+     0.0073
+    ],
+    [
+     29.2393,
+     0.0291
+    ],
+    [
+     29.3546,
+     0.065
+    ],
+    [
+     29.4647,
+     0.1145
+    ],
+    [
+     29.5681,
+     0.177
+    ],
+    [
+     29.6631,
+     0.2515
+    ],
+    [
+     29.7485,
+     0.3369
+    ],
+    [
+     29.823,
+     0.4319
+    ],
+    [
+     29.8855,
+     0.5353
+    ],
+    [
+     29.935,
+     0.6454
+    ],
+    [
+     29.9709,
+     0.7607
+    ],
+    [
+     29.9927,
+     0.8795
+    ],
+    [
+     30.0,
+     1.0
+    ],
+    [
+     30.0,
+     26.0
+    ],
+    [
+     29.9927,
+     26.1205
+    ],
+    [
+     29.9709,
+     26.2393
+    ],
+    [
+     29.935,
+     26.3546
+    ],
+    [
+     29.8855,
+     26.4647
+    ],
+    [
+     29.823,
+     26.5681
+    ],
+    [
+     29.7485,
+     26.6631
+    ],
+    [
+     29.6631,
+     26.7485
+    ],
+    [
+     29.5681,
+     26.823
+    ],
+    [
+     29.4647,
+     26.8855
+    ],
+    [
+     29.3546,
+     26.935
+    ],
+    [
+     29.2393,
+     26.9709
+    ],
+    [
+     29.1205,
+     26.9927
+    ],
+    [
+     29.0,
+     27.0
+    ],
+    [
+     1.0,
+     27.0
+    ],
+    [
+     0.8795,
+     26.9927
+    ],
+    [
+     0.7607,
+     26.9709
+    ],
+    [
+     0.6454,
+     26.935
+    ],
+    [
+     0.5353,
+     26.8855
+    ],
+    [
+     0.4319,
+     26.823
+    ],
+    [
+     0.3369,
+     26.7485
+    ],
+    [
+     0.2515,
+     26.6631
+    ],
+    [
+     0.177,
+     26.5681
+    ],
+    [
+     0.1145,
+     26.4647
+    ],
+    [
+     0.065,
+     26.3546
+    ],
+    [
+     0.0291,
+     26.2393
+    ],
+    [
+     0.0073,
+     26.1205
+    ],
+    [
+     0.0,
+     26.0
+    ],
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.0073,
+     0.8795
+    ],
+    [
+     0.0291,
+     0.7607
+    ],
+    [
+     0.065,
+     0.6454
+    ],
+    [
+     0.1145,
+     0.5353
+    ],
+    [
+     0.177,
+     0.4319
+    ],
+    [
+     0.2515,
+     0.3369
+    ],
+    [
+     0.3369,
+     0.2515
+    ],
+    [
+     0.4319,
+     0.177
+    ],
+    [
+     0.5353,
+     0.1145
+    ],
+    [
+     0.6454,
+     0.065
+    ],
+    [
+     0.7607,
+     0.0291
+    ],
+    [
+     0.8795,
+     0.0073
+    ],
+    [
+     1.0,
+     0.0
+    ]
+   ],
+   "thermal": true
+  }
+ ],
+ "notes": [],
+ "mask": "green",
+ "finish": "HASL",
+ "circuit": "555 LED Flasher.ltsch",
+ "netclasses": {
+  "Default": {
+   "clearance": 0.4,
+   "track": 0.6,
+   "via_pad": 1.8,
+   "via_drill": 0.8,
+   "uvia_pad": 0.3,
+   "uvia_drill": 0.1,
+   "dp_width": 0.6,
+   "dp_gap": 0.4,
+   "colour": ""
+  },
+  "Power": {
+   "clearance": 0.4,
+   "track": 1.2,
+   "via_pad": 1.8,
+   "via_drill": 0.8,
+   "uvia_pad": 0.3,
+   "uvia_drill": 0.1,
+   "dp_width": 0.6,
+   "dp_gap": 0.4,
+   "colour": "#e8a33d"
+  }
+ },
+ "keepouts": [],
+ "cutouts": [],
+ "setup": {
+  "layers": {
+   "F.Paste": true,
+   "B.Paste": true,
+   "F.SilkS": true,
+   "B.SilkS": true,
+   "F.Mask": true,
+   "B.Mask": true,
+   "F.Fab": true,
+   "B.Fab": true,
+   "F.CrtYd": true,
+   "B.CrtYd": true,
+   "F.Adhesive": false,
+   "B.Adhesive": false,
+   "User.Drawings": true,
+   "User.Comments": true,
+   "User.Eco1": false,
+   "User.Eco2": false
+  },
+  "copper_type": {
+   "B.Cu": "signal",
+   "F.Cu": "signal"
+  },
+  "finish": {
+   "edge_plating": false,
+   "castellated": false,
+   "impedance": false,
+   "edge_connector": "none",
+   "copper_weight": "1 oz"
+  },
+  "mask": {
+   "expansion": 0.05,
+   "min_web": 0.1,
+   "mask_to_copper": 0.0,
+   "allow_bridged": false,
+   "tent_front": true,
+   "tent_back": true,
+   "paste_clearance": 0.0,
+   "paste_ratio": 0.0
+  },
+  "text": {
+   "silk_line": 0.12,
+   "silk_text": 1.0,
+   "silk_thick": 0.15,
+   "copper_line": 0.2,
+   "copper_text": 1.5,
+   "copper_thick": 0.3,
+   "edge_line": 0.05,
+   "courtyard_line": 0.05,
+   "fab_line": 0.1,
+   "fab_text": 1.0
+  },
+  "variables": {
+   "PROJECT": "555 blinker",
+   "REVISION": "A",
+   "COMPANY": "",
+   "DESIGNER": ""
+  },
+  "constraints": {
+   "min_connection": 0.0,
+   "copper_to_hole": 0.25,
+   "hole_to_hole": 0.25,
+   "silk_clearance": 0.0,
+   "min_text_height": 0.8,
+   "min_text_thickness": 0.08,
+   "min_uvia_drill": 0.1,
+   "min_uvia_diameter": 0.2,
+   "allow_blind_buried": false,
+   "allow_microvias": false,
+   "arc_deviation": 0.005,
+   "fillets_outside_zone": false,
+   "thermal_spokes": 2,
+   "length_stackup": true
+  },
+  "sizes": {
+   "tracks": [
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    0.8,
+    1.0,
+    1.5
+   ],
+   "vias": [
+    [
+     0.6,
+     0.3
+    ],
+    [
+     0.8,
+     0.4
+    ],
+    [
+     1.0,
+     0.5
+    ]
+   ],
+   "diff_pairs": [
+    [
+     0.2,
+     0.15,
+     0.25
+    ],
+    [
+     0.15,
+     0.15,
+     0.25
+    ]
+   ]
+  },
+  "teardrops": {
+   "round": {
+    "enabled": false,
+    "best_length": 50,
+    "max_length": 1.0,
+    "best_width": 100,
+    "max_width": 2.0,
+    "curved": false,
+    "span_two": true,
+    "prefer_zone": true,
+    "width_limit": 90
+   },
+   "rect": {
+    "enabled": false,
+    "best_length": 50,
+    "max_length": 1.0,
+    "best_width": 100,
+    "max_width": 2.0,
+    "curved": false,
+    "span_two": true,
+    "prefer_zone": true,
+    "width_limit": 90
+   },
+   "track": {
+    "enabled": false,
+    "best_length": 50,
+    "max_length": 1.0,
+    "best_width": 100,
+    "max_width": 2.0,
+    "curved": false,
+    "span_two": true,
+    "prefer_zone": false,
+    "width_limit": 90
+   },
+   "include_vias": true
+  },
+  "tuning": {
+   "single": {
+    "min_amp": 0.2,
+    "max_amp": 1.0,
+    "spacing": 0.6,
+    "corners": "fillet",
+    "radius": 80,
+    "single_sided": false
+   },
+   "pair": {
+    "min_amp": 0.2,
+    "max_amp": 1.0,
+    "spacing": 1.0,
+    "corners": "fillet",
+    "radius": 80,
+    "single_sided": false
+   },
+   "skew": {
+    "min_amp": 0.2,
+    "max_amp": 1.0,
+    "spacing": 0.6,
+    "corners": "fillet",
+    "radius": 80,
+    "single_sided": false
+   }
+  },
+  "netclass_patterns": [],
+  "routing": {
+   "corners": "45",
+   "arc_radius": 0.5
+  },
+  "severity": {
+   "short": "error",
+   "impedance": "warning",
+   "length": "error",
+   "group_length": "error",
+   "skew": "error",
+   "uncoupled": "warning",
+   "via_count": "error",
+   "layer_rule": "error",
+   "class_clearance": "error",
+   "clearance": "error",
+   "creepage": "error",
+   "dangling": "warning",
+   "via_dangling": "warning",
+   "thermal": "error",
+   "unrouted": "warning",
+   "dead_net": "warning",
+   "edge": "error",
+   "copper_side": "warning",
+   "hole_copper": "error",
+   "hole_hole": "error",
+   "colocated": "warning",
+   "width": "error",
+   "acute": "warning",
+   "ring": "error",
+   "drill": "error",
+   "via_size": "error",
+   "uvia": "error",
+   "via_span": "error",
+   "via_in_pad": "warning",
+   "courtyard": "warning",
+   "no_courtyard": "ignore",
+   "outline": "error",
+   "sliver": "warning",
+   "mask_bridge": "error",
+   "mask_web": "warning",
+   "narrow": "warning",
+   "keepout": "error",
+   "silk_pad": "warning",
+   "silk_edge": "warning",
+   "silk_overlap": "warning",
+   "text_size": "warning",
+   "duplicate": "warning",
+   "missing": "warning",
+   "extra": "warning",
+   "net_mismatch": "warning"
+  },
+  "board_data": {
+   "title": "555 blinker",
+   "revision": "A",
+   "company": "",
+   "date": "",
+   "comments": "",
+   "drawn": "",
+   "paper": "auto",
+   "portrait": false,
+   "show": true,
+   "w": 420.0,
+   "h": 297.0
+  },
+  "stackup": [
+   {
+    "kind": "tech",
+    "layer": "F.SilkS",
+    "type": "silk",
+    "material": "Liquid photo",
+    "colour": "white",
+    "thickness": 0.001
+   },
+   {
+    "kind": "tech",
+    "layer": "F.Paste",
+    "type": "paste",
+    "material": ""
+   },
+   {
+    "kind": "tech",
+    "layer": "F.Mask",
+    "type": "mask",
+    "material": "LPI solder mask",
+    "thickness": 0.01,
+    "er": 3.3,
+    "loss": 0.025,
+    "colour": "green"
+   },
+   {
+    "kind": "dielectric",
+    "layer": "Dielectric 1",
+    "type": "core",
+    "material": "FR4",
+    "thickness": 1.545,
+    "er": 4.5,
+    "loss": 0.02
+   },
+   {
+    "kind": "copper",
+    "layer": "B.Cu",
+    "type": "copper",
+    "material": "",
+    "thickness": 0.035
+   },
+   {
+    "kind": "tech",
+    "layer": "B.Mask",
+    "type": "mask",
+    "material": "LPI solder mask",
+    "thickness": 0.01,
+    "er": 3.3,
+    "loss": 0.025,
+    "colour": "green"
+   },
+   {
+    "kind": "tech",
+    "layer": "B.Paste",
+    "type": "paste",
+    "material": ""
+   },
+   {
+    "kind": "tech",
+    "layer": "B.SilkS",
+    "type": "silk",
+    "material": "Liquid photo",
+    "colour": "white",
+    "thickness": 0.001
+   }
+  ],
+  "impedance": [
+   {
+    "name": "50 ohm",
+    "kind": "single",
+    "z": 50.0,
+    "tol": 10.0,
+    "gap": null
+   },
+   {
+    "name": "90 ohm pair (USB)",
+    "kind": "pair",
+    "z": 90.0,
+    "tol": 10.0,
+    "gap": null
+   },
+   {
+    "name": "100 ohm pair (Ethernet, LVDS)",
+    "kind": "pair",
+    "z": 100.0,
+    "tol": 10.0,
+    "gap": null
+   }
+  ]
+ },
+ "netclass_of": {
+  "VCC": "Power",
+  "GND": "Power"
+ },
+ "texts": [],
+ "teardrops": [],
+ "graphics": [],
+ "outline_shape": {
+  "kind": "rect",
+  "x": 0,
+  "y": 0,
+  "w": 30.0,
+  "h": 27.0,
+  "r": 1.0,
+  "radii": null
+ }
+}

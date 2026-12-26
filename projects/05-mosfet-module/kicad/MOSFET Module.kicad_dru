@@ -1,0 +1,18 @@
+(version 1)
+# The distances between net classes, from Litmux Studio's Constraint manager
+(rule "J3 without courtyard"
+  (severity ignore)
+  (condition "A.Reference == 'J3' || B.Reference == 'J3'")
+  (constraint courtyard_clearance (min 0mm)))
+(rule "J4 without courtyard"
+  (severity ignore)
+  (condition "A.Reference == 'J4' || B.Reference == 'J4'")
+  (constraint courtyard_clearance (min 0mm)))
+(rule "J5 without courtyard"
+  (severity ignore)
+  (condition "A.Reference == 'J5' || B.Reference == 'J5'")
+  (constraint courtyard_clearance (min 0mm)))
+(rule "J6 without courtyard"
+  (severity ignore)
+  (condition "A.Reference == 'J6' || B.Reference == 'J6'")
+  (constraint courtyard_clearance (min 0mm)))

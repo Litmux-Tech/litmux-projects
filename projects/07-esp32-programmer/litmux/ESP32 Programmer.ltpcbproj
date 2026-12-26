@@ -1,0 +1,9 @@
+{
+ "format": "litmux-pcb-project",
+ "version": 1,
+ "name": "ESP32 Programmer",
+ "schematic": "ESP32 Programmer.ltsch",
+ "board": "ESP32 Programmer.ltboard",
+ "libraries": "Libraries",
+ "created": "2026-12-25T23:47:17"
+}

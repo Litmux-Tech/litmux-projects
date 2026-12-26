@@ -1,0 +1,43 @@
+MOSFET Module: production files from Litmux Studio
+
+Upload MOSFET_Module-gerbers.zip for the board, then MOSFET_Module-BOM.csv and MOSFET_Module-CPL.csv for assembly.
+
+Order page settings:
+  Base material              FR-4
+  Layers                     2
+  Dimensions                 36.0 x 54.2 mm
+  PCB thickness              1.6 mm
+  PCB colour (solder mask)   Black
+  Silkscreen                 White
+  Surface finish             HASL (lead-free)
+  Outer copper weight        1 oz
+  Via covering               Tented
+  Different designs          1
+  Remove order number        Specify a location (mark it in Fabrication) or pay to remove
+
+The board against JLCPCB's limits:
+  Narrowest track                    0.300 mm           limit 0.10 mm                    ok
+  Smallest clearance (the DRC holds it) 0.150 mm           limit 0.10 mm                    ok
+  Smallest via (hole / pad)          0.30 / 0.60 mm     limit 0.30 mm hole, or 0.20 with a 0.45 pad ok
+  Via ring                           0.150 mm           limit 0.05 mm (pad = hole + 0.1) ok
+  Component hole ring                0.300 mm           limit 0.18 mm (0.25 recommended) ok
+  Smallest plated hole               0.30 mm            limit 0.20 mm                    ok
+  Smallest non-plated hole           3.20 mm            limit 0.50 mm                    ok
+  Copper to board edge (the DRC holds it) 0.30 mm            limit 0.20 mm                    ok
+  Solder mask dams (black mask)      all >= 0.13 mm     limit 0.13 mm                    ok
+  Smallest text                      0.78 mm (C1)       limit 1.0 mm                     check: the house asks 1.0 mm; smaller letters may print blurred (Board Setup > Text & graphics, then Tools > Tidy references)
+  Thinnest silkscreen line           0.12 mm -> 0.15 in the files limit 0.15 mm                    ok: widened to the factory's minimum when the files are written
+  Copper layers                      2                  limit 1 to 32                    ok
+  Board thickness                    1.60 mm            limit 0.4/0.6/0.8/1/1.2/1.6/2 mm; 2.5 to 4.5 for 12+ layers ok
+  Deepest hole for its drill (aspect ratio) 5.3:1 (0.30 mm hole, 1.60 mm board) limit 10:1                       ok
+  Board size                         36.0 x 54.2 mm     limit 3 to 670 x 600 mm          ok
+  Surface finish                     HASL               limit HASL, ENIG, OSP            ok
+  Solder mask colour                 black              limit green, purple, red, yellow, blue, white, black ok
+
+Order numbers (LCSC):
+  32 looked up in the Litmux Library: each is the part on the board
+
+Assembly notes:
+  J2 (Header 1x5) has no LCSC number; the house can not place it
+
+Check the parts' rotations in JLCPCB's placement preview before paying.

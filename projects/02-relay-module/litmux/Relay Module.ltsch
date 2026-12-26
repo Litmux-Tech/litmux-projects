@@ -1,0 +1,1192 @@
+{
+ "format": "ltcirc",
+ "version": 1,
+ "name": "Relay Module",
+ "notes": "",
+ "scope": [
+  null,
+  null
+ ],
+ "parts": [
+  {
+   "id": "p1",
+   "type": "lib_conn_01x03",
+   "ref": "J1",
+   "x": 380,
+   "y": 680,
+   "rot": 0,
+   "mirror": true,
+   "params": {
+    "value": "Conn_01x03"
+   },
+   "footprint": "PinHeader_1x03_P2.54mm_Vertical",
+   "lib": "Conn_01x03",
+   "fields": {
+    "value": "Header 1x3"
+   }
+  },
+  {
+   "id": "p2",
+   "type": "capacitor",
+   "ref": "C1",
+   "x": 490,
+   "y": 520,
+   "rot": 1,
+   "mirror": false,
+   "params": {
+    "C": "10u"
+   },
+   "footprint": "C_0805_2012Metric",
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lib": "C15850",
+   "fields": {
+    "mpn": "CL21A106KAYNNNE",
+    "maker": "Samsung Electro Mechanics",
+    "lcsc": "C15850",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706853615591424",
+    "value": "10uF 25V X5R"
+   }
+  },
+  {
+   "id": "p3",
+   "type": "resistor",
+   "ref": "R1",
+   "x": 510,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "R": "1k",
+    "P": "0.125"
+   },
+   "footprint": "R_0805_2012Metric",
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lib": "C17513",
+   "fields": {
+    "mpn": "0805W8F1001T5E",
+    "maker": "UNI ROYAL Uniroyal Elec",
+    "lcsc": "C17513",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352",
+    "value": "1k"
+   }
+  },
+  {
+   "id": "p4",
+   "type": "resistor",
+   "ref": "R2",
+   "x": 580,
+   "y": 710,
+   "rot": 1,
+   "mirror": false,
+   "params": {
+    "R": "10k",
+    "P": "0.125"
+   },
+   "footprint": "R_0805_2012Metric",
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lib": "C17414",
+   "fields": {
+    "mpn": "0805W8F1002T5E",
+    "maker": "UNI ROYAL Uniroyal Elec",
+    "lcsc": "C17414",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8562006748401074176",
+    "value": "10k"
+   }
+  },
+  {
+   "id": "p5",
+   "type": "npn",
+   "ref": "Q1",
+   "x": 670,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "beta": "200",
+    "Imax": "200m"
+   },
+   "footprint": "SOT-23",
+   "pinmap": {
+    "B": "1",
+    "E": "2",
+    "C": "3"
+   },
+   "lib": "C2146",
+   "fields": {
+    "mpn": "S8050 J3Y",
+    "maker": "Jiangsu Changjing Electronics Technology Co Ltd",
+    "lcsc": "C2146",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579710511040020480",
+    "value": "S8050 J3Y"
+   }
+  },
+  {
+   "id": "p6",
+   "type": "resistor",
+   "ref": "R3",
+   "x": 600,
+   "y": 480,
+   "rot": 1,
+   "mirror": false,
+   "params": {
+    "R": "1k",
+    "P": "0.125"
+   },
+   "footprint": "R_0805_2012Metric",
+   "pinmap": {
+    "a": "1",
+    "b": "2"
+   },
+   "lib": "C17513",
+   "fields": {
+    "mpn": "0805W8F1001T5E",
+    "maker": "UNI ROYAL Uniroyal Elec",
+    "lcsc": "C17513",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706499683172352",
+    "value": "1k"
+   }
+  },
+  {
+   "id": "p7",
+   "type": "led",
+   "ref": "D2",
+   "x": 600,
+   "y": 550,
+   "rot": 1,
+   "mirror": false,
+   "params": {
+    "colour": "red",
+    "Imax": "30m",
+    "Vf": "2.05"
+   },
+   "footprint": "LED_0805_2012Metric",
+   "pinmap": {
+    "b": "1",
+    "a": "2"
+   },
+   "lib": "C84256",
+   "fields": {
+    "mpn": "NCD0805R1",
+    "maker": "Foshan NationStar Optoelectronics",
+    "lcsc": "C84256",
+    "datasheet": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757972462921224192",
+    "value": "red"
+   }
+  },
+  {
+   "id": "p8",
+   "type": "diode",
+   "ref": "D1",
+   "x": 660,
+   "y": 520,
+   "rot": 3,
+   "mirror": false,
+   "params": {
+    "Imax": "1"
+   },
+   "footprint": "D_SOD-123",
+   "pinmap": {
+    "b": "1",
+    "a": "2"
+   },
+   "lib": "1N4148W",
+   "fields": {
+    "value": "1N4148W",
+    "mpn": "1N4148W",
+    "maker": "ST (Semtech, Shanghai)",
+    "lcsc": "C81598",
+    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/8abd7fc00ebe41ffb03ad1383c10753b.pdf?productCode=C81598"
+   }
+  },
+  {
+   "id": "p9",
+   "type": "relay",
+   "ref": "K1",
+   "x": 780,
+   "y": 520,
+   "rot": 0,
+   "mirror": false,
+   "params": {},
+   "footprint": "Relay_SPDT_SRD-05VDC-SL-C",
+   "pinmap": {
+    "1": "2",
+    "2": "5",
+    "COM": "1",
+    "NC": "3",
+    "NO": "4"
+   },
+   "lib": "SRD-05VDC-SL-C",
+   "fields": {
+    "value": "SRD-05VDC-SL-C",
+    "mpn": "SRD-05VDC-SL-C",
+    "maker": "Ningbo Songle Relay",
+    "lcsc": "C35449",
+    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/9ddfe54b7529126320ff1ddcabf6bab7.pdf?productCode=C35449"
+   }
+  },
+  {
+   "id": "p10",
+   "type": "lib_kf301_5_0_3p",
+   "ref": "J2",
+   "x": 1040,
+   "y": 640,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "value": "KF301-5.0-3P"
+   },
+   "footprint": "TerminalBlock_1x03_P5.08mm",
+   "lib": "KF301-5.0-3P",
+   "fields": {
+    "value": "KF301-5.0-3P",
+    "mpn": "KF301-5.0-3P",
+    "maker": "Cixi Kefa Elec (KEFA)",
+    "lcsc": "C474882",
+    "datasheet": "https://datasheet.lcsc.com/datasheet/pdf/dbe48a1bef5e997cc12dba31bc0ac67e.pdf?productCode=C474882"
+   }
+  },
+  {
+   "id": "p11",
+   "type": "lib_mountinghole_m3",
+   "ref": "H1",
+   "x": 730,
+   "y": 720,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "value": "M3"
+   },
+   "footprint": "MountingHole_3.2mm_M3",
+   "lib": "MountingHole_M3",
+   "fields": {
+    "value": "M3"
+   }
+  },
+  {
+   "id": "p12",
+   "type": "lib_mountinghole_m3",
+   "ref": "H2",
+   "x": 730,
+   "y": 760,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "value": "M3"
+   },
+   "footprint": "MountingHole_3.2mm_M3",
+   "lib": "MountingHole_M3",
+   "fields": {
+    "value": "M3"
+   }
+  },
+  {
+   "id": "p18",
+   "type": "power",
+   "ref": "#PWR1",
+   "x": 490,
+   "y": 430,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "5V"
+   }
+  },
+  {
+   "id": "p29",
+   "type": "netlabel",
+   "ref": "#N1",
+   "x": 440,
+   "y": 680,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "5V",
+    "style": "tag",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p32",
+   "type": "ground",
+   "ref": "GND",
+   "x": 430,
+   "y": 720,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p34",
+   "type": "ground",
+   "ref": "GND",
+   "x": 490,
+   "y": 570,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p36",
+   "type": "ground",
+   "ref": "GND",
+   "x": 580,
+   "y": 760,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p38",
+   "type": "ground",
+   "ref": "GND",
+   "x": 680,
+   "y": 710,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p48",
+   "type": "netlabel",
+   "ref": "#N2",
+   "x": 840,
+   "y": 460,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "NO",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p49",
+   "type": "netlabel",
+   "ref": "#N3",
+   "x": 880,
+   "y": 490,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "NC",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p50",
+   "type": "netlabel",
+   "ref": "#N4",
+   "x": 850,
+   "y": 640,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "COM",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p51",
+   "type": "netlabel",
+   "ref": "#N5",
+   "x": 440,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "IN",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p52",
+   "type": "netlabel",
+   "ref": "#N6",
+   "x": 550,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "BASE",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p53",
+   "type": "netlabel",
+   "ref": "#N7",
+   "x": 710,
+   "y": 600,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "COIL",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p54",
+   "type": "netlabel",
+   "ref": "#N8",
+   "x": 600,
+   "y": 520,
+   "rot": 1,
+   "mirror": false,
+   "params": {
+    "name": "LED",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p55",
+   "type": "dcsupply",
+   "ref": "PS1",
+   "x": 1230,
+   "y": 610,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "V": "5",
+    "Imax": "1"
+   },
+   "attrs": {
+    "exclude_board": true,
+    "exclude_bom": true
+   }
+  },
+  {
+   "id": "p56",
+   "type": "funcgen",
+   "ref": "G1",
+   "x": 1370,
+   "y": 610,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "wave": "square",
+    "f": "0.5",
+    "V": "1.65",
+    "offset": "1.65"
+   },
+   "attrs": {
+    "exclude_board": true,
+    "exclude_bom": true
+   }
+  },
+  {
+   "id": "p57",
+   "type": "battery",
+   "ref": "BAT1",
+   "x": 1540,
+   "y": 610,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "V": "12",
+    "r": "0.1"
+   },
+   "attrs": {
+    "exclude_board": true,
+    "exclude_bom": true
+   }
+  },
+  {
+   "id": "p58",
+   "type": "lamp",
+   "ref": "LA1",
+   "x": 1630,
+   "y": 550,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "V": "12",
+    "P": "5"
+   },
+   "attrs": {
+    "exclude_board": true,
+    "exclude_bom": true
+   }
+  },
+  {
+   "id": "p60",
+   "type": "power",
+   "ref": "#PWR2",
+   "x": 1230,
+   "y": 560,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "5V"
+   }
+  },
+  {
+   "id": "p62",
+   "type": "ground",
+   "ref": "GND",
+   "x": 1230,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p65",
+   "type": "netlabel",
+   "ref": "#N9",
+   "x": 1410,
+   "y": 560,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "IN",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p67",
+   "type": "ground",
+   "ref": "GND",
+   "x": 1370,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {}
+  },
+  {
+   "id": "p71",
+   "type": "netlabel",
+   "ref": "#N10",
+   "x": 1720,
+   "y": 550,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "COM",
+    "style": "local",
+    "dir": "bidi"
+   }
+  },
+  {
+   "id": "p74",
+   "type": "netlabel",
+   "ref": "#N11",
+   "x": 1600,
+   "y": 660,
+   "rot": 0,
+   "mirror": false,
+   "params": {
+    "name": "NO",
+    "style": "local",
+    "dir": "bidi"
+   }
+  }
+ ],
+ "wires": [
+  {
+   "id": "w13",
+   "a": [
+    490,
+    430
+   ],
+   "b": [
+    750,
+    430
+   ]
+  },
+  {
+   "id": "w14",
+   "a": [
+    490,
+    430
+   ],
+   "b": [
+    490,
+    490
+   ]
+  },
+  {
+   "id": "w15",
+   "a": [
+    600,
+    430
+   ],
+   "b": [
+    600,
+    450
+   ]
+  },
+  {
+   "id": "w16",
+   "a": [
+    660,
+    430
+   ],
+   "b": [
+    660,
+    490
+   ]
+  },
+  {
+   "id": "w17",
+   "a": [
+    750,
+    430
+   ],
+   "b": [
+    750,
+    490
+   ]
+  },
+  {
+   "id": "w19",
+   "a": [
+    600,
+    600
+   ],
+   "b": [
+    750,
+    600
+   ]
+  },
+  {
+   "id": "w20",
+   "a": [
+    600,
+    580
+   ],
+   "b": [
+    600,
+    600
+   ]
+  },
+  {
+   "id": "w21",
+   "a": [
+    660,
+    550
+   ],
+   "b": [
+    660,
+    600
+   ]
+  },
+  {
+   "id": "w22",
+   "a": [
+    750,
+    550
+   ],
+   "b": [
+    750,
+    600
+   ]
+  },
+  {
+   "id": "w23",
+   "a": [
+    680,
+    600
+   ],
+   "b": [
+    680,
+    630
+   ]
+  },
+  {
+   "id": "w24",
+   "a": [
+    600,
+    510
+   ],
+   "b": [
+    600,
+    520
+   ]
+  },
+  {
+   "id": "w25",
+   "a": [
+    410,
+    660
+   ],
+   "b": [
+    480,
+    660
+   ]
+  },
+  {
+   "id": "w26",
+   "a": [
+    540,
+    660
+   ],
+   "b": [
+    650,
+    660
+   ]
+  },
+  {
+   "id": "w27",
+   "a": [
+    580,
+    660
+   ],
+   "b": [
+    580,
+    680
+   ]
+  },
+  {
+   "id": "w28",
+   "a": [
+    410,
+    680
+   ],
+   "b": [
+    440,
+    680
+   ]
+  },
+  {
+   "id": "w30",
+   "a": [
+    410,
+    700
+   ],
+   "b": [
+    430,
+    700
+   ]
+  },
+  {
+   "id": "w31",
+   "a": [
+    430,
+    700
+   ],
+   "b": [
+    430,
+    720
+   ]
+  },
+  {
+   "id": "w33",
+   "a": [
+    490,
+    550
+   ],
+   "b": [
+    490,
+    570
+   ]
+  },
+  {
+   "id": "w35",
+   "a": [
+    580,
+    740
+   ],
+   "b": [
+    580,
+    760
+   ]
+  },
+  {
+   "id": "w37",
+   "a": [
+    680,
+    690
+   ],
+   "b": [
+    680,
+    710
+   ]
+  },
+  {
+   "id": "w39",
+   "a": [
+    800,
+    490
+   ],
+   "b": [
+    800,
+    460
+   ]
+  },
+  {
+   "id": "w40",
+   "a": [
+    800,
+    460
+   ],
+   "b": [
+    980,
+    460
+   ]
+  },
+  {
+   "id": "w41",
+   "a": [
+    980,
+    460
+   ],
+   "b": [
+    980,
+    620
+   ]
+  },
+  {
+   "id": "w42",
+   "a": [
+    980,
+    620
+   ],
+   "b": [
+    1010,
+    620
+   ]
+  },
+  {
+   "id": "w43",
+   "a": [
+    820,
+    490
+   ],
+   "b": [
+    940,
+    490
+   ]
+  },
+  {
+   "id": "w44",
+   "a": [
+    940,
+    490
+   ],
+   "b": [
+    940,
+    660
+   ]
+  },
+  {
+   "id": "w45",
+   "a": [
+    940,
+    660
+   ],
+   "b": [
+    1010,
+    660
+   ]
+  },
+  {
+   "id": "w46",
+   "a": [
+    810,
+    550
+   ],
+   "b": [
+    810,
+    640
+   ]
+  },
+  {
+   "id": "w47",
+   "a": [
+    810,
+    640
+   ],
+   "b": [
+    1010,
+    640
+   ]
+  },
+  {
+   "id": "w59",
+   "a": [
+    1230,
+    580
+   ],
+   "b": [
+    1230,
+    560
+   ]
+  },
+  {
+   "id": "w61",
+   "a": [
+    1230,
+    640
+   ],
+   "b": [
+    1230,
+    660
+   ]
+  },
+  {
+   "id": "w63",
+   "a": [
+    1370,
+    580
+   ],
+   "b": [
+    1370,
+    560
+   ]
+  },
+  {
+   "id": "w64",
+   "a": [
+    1370,
+    560
+   ],
+   "b": [
+    1410,
+    560
+   ]
+  },
+  {
+   "id": "w66",
+   "a": [
+    1370,
+    640
+   ],
+   "b": [
+    1370,
+    660
+   ]
+  },
+  {
+   "id": "w68",
+   "a": [
+    1540,
+    580
+   ],
+   "b": [
+    1540,
+    550
+   ]
+  },
+  {
+   "id": "w69",
+   "a": [
+    1540,
+    550
+   ],
+   "b": [
+    1600,
+    550
+   ]
+  },
+  {
+   "id": "w70",
+   "a": [
+    1660,
+    550
+   ],
+   "b": [
+    1720,
+    550
+   ]
+  },
+  {
+   "id": "w72",
+   "a": [
+    1540,
+    640
+   ],
+   "b": [
+    1540,
+    660
+   ]
+  },
+  {
+   "id": "w73",
+   "a": [
+    1540,
+    660
+   ],
+   "b": [
+    1600,
+    660
+   ]
+  }
+ ],
+ "frames": [
+  {
+   "id": "f75",
+   "title": "5 V side",
+   "x": 290,
+   "y": 360,
+   "w": 490,
+   "h": 480
+  },
+  {
+   "id": "f76",
+   "title": "Contact side, up to 250 V",
+   "x": 780,
+   "y": 360,
+   "w": 370,
+   "h": 480
+  },
+  {
+   "id": "f77",
+   "title": "Test bench, for the simulator only",
+   "x": 1170,
+   "y": 360,
+   "w": 600,
+   "h": 480
+  }
+ ],
+ "graphics": [
+  {
+   "id": "g78",
+   "kind": "text",
+   "pts": [
+    [
+     310,
+     795
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "R1 lets 2.6 mA into the base from a 3.3 V pin, enough to switch the coil's 71 mA.",
+   "size": 8
+  },
+  {
+   "id": "g79",
+   "kind": "text",
+   "pts": [
+    [
+     310,
+     810
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "R2 holds the relay off while the controller starts and its pin floats.",
+   "size": 8
+  },
+  {
+   "id": "g80",
+   "kind": "text",
+   "pts": [
+    [
+     310,
+     825
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "D1 lets the coil's current run out when Q1 lets go.",
+   "size": 8
+  },
+  {
+   "id": "g81",
+   "kind": "text",
+   "pts": [
+    [
+     800,
+     780
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "7 A at 250 V AC, the lowest rating of the SRD family.",
+   "size": 8
+  },
+  {
+   "id": "g82",
+   "kind": "text",
+   "pts": [
+    [
+     800,
+     795
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "The 5 V copper stays 3.7 mm away through the air",
+   "size": 8
+  },
+  {
+   "id": "g83",
+   "kind": "text",
+   "pts": [
+    [
+     800,
+     810
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "and 6.4 mm along the board, round the slot.",
+   "size": 8
+  },
+  {
+   "id": "g84",
+   "kind": "text",
+   "pts": [
+    [
+     800,
+     825
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "The relay itself is tested at 1500 V AC, coil to contacts.",
+   "size": 8
+  },
+  {
+   "id": "g85",
+   "kind": "text",
+   "pts": [
+    [
+     1190,
+     825
+    ]
+   ],
+   "w": 1.0,
+   "dash": "solid",
+   "fill": false,
+   "text": "Press RUN: the pin goes on and off every second, at 3.3 V.",
+   "size": 8
+  }
+ ],
+ "sheet": {
+  "show": true,
+  "paper": "A4",
+  "portrait": false,
+  "title": "Relay module, 5 V coil, one changeover contact",
+  "company": "Litmux Technologies",
+  "drawn": "Litmux Studio",
+  "date": "2026-12-24",
+  "checked": "",
+  "number": "LT-MOD-01",
+  "revision": "A"
+ },
+ "next_id": 85
+}

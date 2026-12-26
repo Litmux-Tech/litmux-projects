@@ -1,0 +1,6 @@
+(version 1)
+# The distances between net classes, from Litmux Studio's Constraint manager
+(rule "H2 without courtyard"
+  (severity ignore)
+  (condition "A.Reference == 'H2' || B.Reference == 'H2'")
+  (constraint courtyard_clearance (min 0mm)))

@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Litmux")(type "KiCad")(uri "${KIPRJMOD}/Litmux.kicad_sym")(options "")(descr "Exported from Litmux Studio"))
+  (lib (name "Litmux_power")(type "KiCad")(uri "${KIPRJMOD}/Litmux_power.kicad_sym")(options "")(descr "Exported from Litmux Studio"))
+)
